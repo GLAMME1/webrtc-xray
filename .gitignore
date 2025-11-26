@@ -1,0 +1,38 @@
+# Go-специфичные файлы
+*.exe                # Исполняемые файлы (Windows)
+*.bin                # Исполняемые файлы (Linux/macOS)
+webrtc-xray          # Имя вашего исполняемого файла (без расширения)
+webrtc-xray.exe      # Имя вашего исполняемого файла (Windows)
+pkg/                 # Скомпилированные пакеты Go
+
+# Локальные секреты / Учетные данные
+# Этот файл будет содержать зашифрованные учетные данные для провайдеров.
+# Он НИ В КОЕМ СЛУЧАЕ не должен попасть в Git!
+*.enc                # Паттерн для всех файлов с расширением .enc (например, creds.enc)
+
+# IDE-специфичные файлы
+.idea/               # Для GoLand / IntelliJ IDEA
+.vscode/             # Для Visual Studio Code
+*.iml                # Файлы GoLand/IntelliJ
+
+# Файлы операционной системы
+.DS_Store            # macOS
+Thumbs.db            # Windows
+
+# Логи и временные файлы
+*.log
+tmp/
+logs/
+
+# Результаты тестов
+*.test               # Скомпилированные тестовые бинарники
+*.out                # Вывод тестов
+test_results/        # Если будут сохраняться результаты тестов
+
+# Внешние зависимости (если будут появляться, например, для Playwright/Puppeteer)
+node_modules/
+package.json
+package-lock.json
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
