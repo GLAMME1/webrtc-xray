@@ -5,9 +5,6 @@ import (
 	"testing"
 )
 
-func TestCoturnIntegration(t *testing.T) {
-	// TODO: spawn coturn, поднять два транспорта-server/client, assert relay-candidates
-}
 
 func TestAllCandidatesRelay(t *testing.T) {
 	candidates := []string{
