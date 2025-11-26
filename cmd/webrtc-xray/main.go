@@ -1,10 +1,13 @@
 package main
 
 import (
-	"webrtc-xray/internal/interfaces"
+	"webrtc-xray/internal/api"
 )
 
 func main() {
-	server := interfaces.NewHTTPServer()
-	server.Run()
+	validTokens := map[string]struct{}{"testtoken": {}}
+	srv := api.NewServer(validTokens)
+	if err := srv.Run(":8080"); err != nil {
+		panic(err)
+	}
 }

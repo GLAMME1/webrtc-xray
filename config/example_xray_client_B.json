@@ -1,0 +1,30 @@
+{
+  "outbounds": [
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {"address": "server-address", "port": 443, "users": [
+            {"id": "uuid-123"}
+          ]}
+        ]
+      },
+      "streamSettings": {
+        "network": "webrtc",
+        "webrtcSettings": {
+          "sdp": "...client-answer-sdp...",
+          "ice_ufrag": "B456u",
+          "ice_pwd": "Bpassword",
+          "candidates": [
+            "candidate:...relay-B..."
+          ],
+          "turn_urls": ["turn:turn.example.com:3478?transport=udp"],
+          "turn_user": "turnUserB",
+          "turn_pass": "turnPassB",
+          "fingerprint": "sha-256 ...",
+          "dtls": true
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "inbounds": [
+    {
+      "protocol": "vless",
+      "port": 443,
+      "settings": {
+        "clients": [
+          {"id": "uuid-123"}
+        ]
+      },
+      "streamSettings": {
+        "network": "webrtc",
+        "webrtcSettings": {
+          "sdp": "...server-offer-sdp...",
+          "ice_ufrag": "A123u",
+          "ice_pwd": "Apassword",
+          "candidates": [
+            "candidate:...relay-A..."
+          ],
+          "turn_urls": ["turn:turn.example.com:3478?transport=udp"],
+          "turn_user": "turnUserA",
+          "turn_pass": "turnPassA",
+          "fingerprint": "sha-256 ...",
+          "dtls": true
+        }
+      }
+    }
+  ]
+}
